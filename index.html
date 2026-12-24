@@ -2,12 +2,299 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<title>Netvliesoperatie.Info</title>
-<link rel="canonical" href="https://netvliesoperatie.info/">
-<meta http-equiv="refresh" content="0; url=https://netvliesoperatie.info/">
-<script>location.replace('https://netvliesoperatie.info/' + location.hash);</script>
+<script>/* oude links naar de patiëntensite blijven werken */if(/^#(aandoeningen|operaties|rond-de-operatie|chirurg|verwijzers|3d-oog|eerste-consult|voor-operatie|tijdens-operatie|na-operatie|houding-na-operatie|siliconenolie-verwijderen|amsler-kaart|actueel|achtergrond|klachtenregeling|privacyverklaring|disclaimer)(\/|$)/.test(location.hash))location.replace("https://netvliesoperatie.info/"+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koen van Overdam</title>
+<meta name="claude:search" content="Persoonlijke website van vitreoretinaal chirurg Koen van Overdam, in het Nederlands en Engels. Wit, marineblauw en goud, met een draaiend opengewerkt 3D-oog, onderzoek, profiel, publicatielijst met filter, nieuws en contact. Bezoekers kiezen taal, licht of donker, helderheid en lettergrootte, en kunnen de pagina laten voorlezen.">
+<meta name="description" content="Dr. Koen van Overdam, vitreoretinaal chirurg in Rotterdam en Ede. Onderzoek naar PVR, vitreoschisis en vitreale cortexresten, publicaties, instrumenten en nieuws.">
+<link rel="canonical" href="https://overdam.nl/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Koen van Overdam, vitreoretinaal chirurg">
+<meta property="og:description" content="Onderzoek, publicaties, instrumenten en nieuws.">
+<meta property="og:url" content="https://overdam.nl/">
+<meta property="og:image" content="https://overdam.nl/img/oog.jpg">
+<link rel="icon" href="img/logo.png">
+<style>
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-normal.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+/* Kleuren, letters en opzet gelijk aan internationalvitreoussociety.com */
+:root{color-scheme:light;--on:#fff;--panel:#023a86;--paper:#fff;--mist:#f1f5fa;--cream:#faf8f4;--ink:#0d1f3c;--soft:#4a5870;--line:#e4dfd3;--navy:#023a86;--gold:#c8901a;--goldink:#8a6210;--serif:"Source Serif 4",Georgia,serif;--sans:"IBM Plex Sans",-apple-system,"Segoe UI",sans-serif}
+html[data-weergave=donker]{color-scheme:dark;--paper:#0b1628;--mist:#101e35;--cream:#131a28;--ink:#e9eef6;--soft:#aab7c9;--line:#24344d;--navy:#8db2f0;--on:#0b1628;--panel:#12305f;--gold:#dca53a;--goldink:#e3b453}
+html[data-weergave=donker] .mist{--line:#2a3d5c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration-color:var(--gold);text-underline-offset:3px}a:hover{color:var(--navy)}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.75rem,2.7vw,2.3rem);line-height:1.15}p{margin:0}ul,dl{margin:0;padding:0;list-style:none}
+.wrap{max-width:1160px;margin:auto;padding:0 48px}
+.btn{display:inline-flex;align-items:center;min-height:48px;font-weight:500;text-decoration:none;background:var(--navy);color:var(--on);padding:10px 22px;border-radius:3px}.btn:hover{background:var(--ink);color:var(--paper)}
+.kicker{font:600 .8125rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--goldink);margin:0 0 14px}
+.band{padding:96px 0;border-top:1px solid var(--line)}
+.mist{background:var(--mist);border-top:0;--line:#d9e1ec}.cream{background:var(--cream);border-top:0}
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:64px;align-items:start}
+.end{align-items:end}.intro{color:var(--soft);max-width:60ch}
+.prose p{font-size:1.0625rem;color:var(--soft);max-width:62ch;text-wrap:pretty}.prose p+p{margin-top:18px}
+.organs div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:32px;padding:18px 0;border-top:1px solid var(--line)}.organs div:last-child{border-bottom:1px solid var(--line)}
+.organs dt{font-family:var(--serif);font-size:1.15rem}.organs dd{margin:0;color:var(--soft)}
+@media(max-width:960px){.split{grid-template-columns:minmax(0,1fr);gap:28px}.band{padding:72px 0}}
+@media(max-width:640px){.wrap{padding:0 20px}.band{padding:56px 0}.organs div{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-<p>Deze site staat nu op <a href="https://netvliesoperatie.info/">netvliesoperatie.info</a>.</p>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--paper);border-top:4px solid var(--gold);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:0 32px;min-height:68px}
+.brand{font:400 1.12rem var(--serif);text-decoration:none;white-space:nowrap;margin-right:auto;padding:10px 0}
+.nav{display:flex;gap:26px;font-size:.95rem;overflow-x:auto;scrollbar-width:none}.nav a{flex:none;text-decoration:none;color:var(--soft);padding:10px 0}.nav a:hover{color:var(--ink)}
+.top .btn{min-height:40px;padding:6px 16px;font-size:.9rem}
+@media(max-width:960px){.top .wrap{flex-wrap:wrap;padding-top:8px}.nav{order:3;width:100%}html{scroll-padding-top:120px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Koen van Overdam</a>
+  <nav class="nav" data-l="Hoofdmenu|Main menu" aria-label="Hoofdmenu"><a href="#onderzoek" data-t="0">Onderzoek</a><a href="#over" data-t="1">Over mij</a><a href="#werkterrein" data-t="2">Werkterrein</a><a href="#publicaties" data-t="3">Publicaties</a><a href="#nieuws" data-t="4">Nieuws</a></nav>
+  <a class="btn" href="#contact" data-t="5">Contact</a>
+</div></header>
+
+<style>
+.bar .wrap{display:flex;justify-content:flex-end;align-items:center;gap:4px;padding-block:6px}.bar{border-bottom:1px solid var(--line)}
+.bar details{position:relative}.bar summary{list-style:none;display:grid;place-items:center;width:44px;height:44px;border-radius:3px;cursor:pointer;color:var(--soft)}.bar summary::-webkit-details-marker{display:none}
+.bar summary:hover,.bar details[open] summary{color:var(--navy);background:var(--mist)}.bar summary svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.aa{font:600 1.3rem/1 var(--sans)}.aa small{font-size:.65em}
+.pop{position:absolute;right:0;top:calc(100% + 6px);z-index:4;width:280px;padding:18px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:0 0 4px 4px;box-shadow:0 12px 30px #0d1f3c22}
+.pop h2{font:600 1rem var(--sans);margin-bottom:12px}.pop label{display:flex;justify-content:space-between;color:var(--soft);font-size:.94rem;margin-top:14px}
+.pop input{width:100%;height:32px;margin:0;accent-color:var(--navy);cursor:pointer}
+.two{display:flex;gap:8px}.two button,.pop .reset,.lang button{min-height:44px;font:500 .94rem var(--sans);border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:3px;cursor:pointer;padding:6px 12px}.two button{flex:1}
+.two button[aria-pressed=true],.lang button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--on)}.two button:hover,.reset:hover,.lang button:hover{border-color:var(--navy)}.pop .reset{margin-top:8px}
+.lang{display:flex;margin-left:10px}.lang button{min-width:44px;border-color:var(--navy)}.lang button:first-child{border-radius:3px 0 0 3px}.lang button:last-child{border-radius:0 3px 3px 0;border-left:0}
+.leest{background:color-mix(in srgb,var(--gold) 22%,transparent)}
+@media(max-width:480px){.pop{position:fixed;left:20px;right:20px;top:auto;bottom:20px;width:auto;border-radius:4px}}
+</style>
+<div class="bar"><div class="wrap" id="instel">
+  <details id="d-lees"><summary data-l="Voorlezen|Read aloud" aria-label="Voorlezen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></summary>
+    <div class="pop"><h2 data-n="Voorlezen|Read aloud">Voorlezen</h2><div class="two"><button type="button" id="lees" data-n="Afspelen|Play">Afspelen</button><button type="button" id="stop" data-n="Stop|Stop">Stop</button></div><label for="snel"><span data-n="Snelheid|Speed">Snelheid</span><output id="snel-o">1.0×</output></label><input type="range" id="snel" min="0.8" max="2" step="0.1" value="1"><p id="geen" hidden data-n="Deze browser kan niet voorlezen.|This browser cannot read aloud.">Deze browser kan niet voorlezen.</p></div></details>
+  <details id="d-weer"><summary data-l="Weergave|Display" aria-label="Weergave"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg></summary>
+    <div class="pop"><h2 data-n="Weergave|Display">Weergave</h2><div class="two"><button type="button" id="licht" aria-pressed="true" data-n="Licht|Light">Licht</button><button type="button" id="donker" aria-pressed="false" data-n="Donker|Dark">Donker</button></div><label for="held"><span data-n="Helderheid|Brightness">Helderheid</span><output id="held-o">100%</output></label><input type="range" id="held" min="60" max="130" step="5" value="100"><button type="button" class="reset" id="r-weer" data-n="Herstellen|Reset">Herstellen</button></div></details>
+  <details id="d-let"><summary data-l="Lettergrootte|Text size" aria-label="Lettergrootte"><span class="aa" aria-hidden="true"><small>A</small>A</span></summary>
+    <div class="pop"><h2 data-n="Lettergrootte|Text size">Lettergrootte</h2><label for="let" style="margin-top:0"><span data-n="Grootte|Size">Grootte</span><output id="let-o">100%</output></label><input type="range" id="let" min="90" max="135" step="5" value="100"><button type="button" class="reset" id="r-let" data-n="Herstellen|Reset">Herstellen</button></div></details>
+  <div class="lang" role="group" aria-label="Taal / Language"><button type="button" data-taal="nl" lang="nl" aria-label="Nederlands" aria-pressed="true">NL</button><button type="button" data-taal="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div>
+</div></div>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:32px;align-items:center;padding-block:32px 40px}
+.hero h1{font-weight:300;font-size:clamp(2.5rem,5vw,4rem);line-height:1.05;letter-spacing:-.01em}
+.strap{font:italic 400 1.3rem var(--serif);color:var(--soft);margin-top:18px}
+.foot{margin-top:40px;display:grid;gap:20px;justify-items:start}.foot p{color:var(--soft);max-width:44ch}
+.eye{position:relative}.eye video{width:100%;aspect-ratio:1;max-height:calc(100vh - 150px);min-height:280px;object-fit:contain}
+.eye button{position:absolute;right:0;bottom:0;width:44px;height:44px;border:1px solid var(--line);border-radius:3px;background:var(--paper);padding:13px;cursor:pointer}.eye svg{display:block;width:100%;fill:var(--navy)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);gap:8px;padding-block:12px 48px}.eye{order:-1}.eye video{max-height:46vh}.foot{margin-top:26px}}
+</style>
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <h1 data-t="6">Dr. Koen van&nbsp;Overdam</h1>
+    <p class="strap" data-t="7">Vitreoretinaal chirurg in Rotterdam en Ede</p>
+    <div class="foot">
+      <a class="btn" id="naar3d" href="https://netvliesoperatie.info/#3d-oog" data-t="8">Open het oog in 3D</a>
+      <p data-t="9">Bent u patiënt, of verwijst u een patiënt? Ga naar <a href="https://netvliesoperatie.info/">netvliesoperatie.info</a>.</p>
+    </div>
+  </div>
+  <div class="eye">
+    <video id="oog" src="img/oog.mp4" poster="img/oog.jpg" width="960" height="960" autoplay muted loop playsinline data-l="Opengewerkt 3D-model van het oog dat langzaam draait. Er ontstaan glasvochttroebelingen, trocars en infuus worden zichtbaar, en vitrectoom en lichtprobe verwijderen de troebelingen|Cutaway 3D model of the eye, turning slowly. Vitreous opacities form, trocars and an infusion line appear, and a vitrector and light probe remove the opacities" aria-label="Opengewerkt 3D-model van het oog dat langzaam draait. Er ontstaan glasvochttroebelingen, trocars en een infuus verschijnen, een vitrectoom verwijdert de troebelingen bij het licht van een lichtprobe, en het begint opnieuw"></video>
+    <button id="stil" type="button" aria-label="Animatie pauzeren"><svg viewBox="0 0 16 16"><path d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z"/></svg></button>
+  </div>
+</section>
+
+<style>
+.mission{font:300 clamp(1.75rem,3.9vw,3.3rem)/1.17 var(--serif);letter-spacing:-.005em;max-width:34ch;text-wrap:balance}
+.parts{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.parts a{display:block;height:100%;padding-top:22px;border-top:2px solid var(--gold);text-decoration:none;font:400 clamp(1.3rem,1.9vw,1.6rem)/1.25 var(--serif);text-wrap:balance}
+@media(max-width:640px){.parts{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:40px}}
+</style>
+<section class="band mist" id="onderzoek"><div class="wrap">
+  <h2 class="kicker" data-t="0">Onderzoek</h2>
+  <p class="mission" data-t="10">Waarom ontstaat er littekenweefsel na een netvliesloslating, en hoe voorkomen we het?</p>
+  <ul class="parts"><li><a href="#cortexresten" data-t="11">Glasvochtresten op het netvlies</a></li><li><a href="#lijnen" data-t="12">Hemangioblastomen bij Von Hippel-Lindau</a></li><li><a href="#lijnen" data-t="13">Nieuwe instrumenten voor de netvlieschirurgie</a></li></ul>
+</div></section>
+
+<style>.big{font:300 clamp(4.5rem,9vw,7.5rem)/1 var(--serif);color:var(--navy);margin-bottom:12px}.wide{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.wide h2{margin-bottom:22px}.wide img{border-radius:4px}.wide .big{margin-top:30px}@media(max-width:960px){.wide{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band" id="cortexresten"><div class="wrap split wide">
+  <div class="prose">
+    <p class="kicker" style="font-size:.8125rem;color:var(--goldink)" data-t="14">Vitreale cortexresten</p><h2 data-t="15">Wat achterblijft op het netvlies</h2>
+    <p data-t="16">Bij het loslaten van het glasvocht kan de achterste laag splijten (vitreoschisis). Er blijft dan een dun laagje glasvocht op het netvlies achter.</p>
+    <p class="big" style="font-size:clamp(4.5rem,9vw,7.5rem);color:var(--navy)">36%</p>
+    <p data-t="17">van de ogen had zulke resten op het perifere netvlies bij vitrectomie voor een netvliesloslating, in een prospectieve studie van 100 ogen. De resten hingen samen met proliferatieve vitreoretinopathie (PVR) en met een nieuwe loslating. <a href="https://doi.org/10.1111/aos.15687">Acta Ophthalmol 2024</a></p>
+    <p data-t="18">Met J. Sebag beschreef ik PVR als samenspel van drie routes: vitreale steigers, inflammatoire conditionering en retinale remodellering. <a href="https://doi.org/10.1111/aos.70219">Acta Ophthalmol 2026</a></p>
+  </div>
+  <img src="img/operatie.jpg" width="1230" height="1000" loading="lazy" alt="Koen van Overdam opereert door de operatiemicroscoop">
+</div></section>
+
+<style>
+.trio{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.trio article{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--navy);padding:24px 26px 28px;border-radius:0 0 4px 4px}
+.trio h3{font-size:1.45rem;line-height:1.2}.trio p{margin-top:12px;color:var(--soft)}
+@media(max-width:960px){.trio{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style>
+<section class="band cream" id="lijnen"><div class="wrap">
+  <div class="split end"><div><p class="kicker" data-t="19">Ziektebeeld en techniek</p><h2 data-t="20">Van beloop tot instrument</h2></div><p class="intro" data-t="21">Naast PVR onderzoek ik een zeldzame netvliestumor en ontwikkel ik gereedschap voor de operatie zelf.</p></div>
+  <div class="trio">
+    <article><h3 data-t="22">Hemangioblastomen bij VHL</h3><p data-t="23">Vaatgezwellen van het netvlies die kunnen lekken en littekenweefsel vormen. Ik onderzoek het beloop, de genetica en de waarde van vroeg opereren, met tien jaar follow-up. <a href="https://doi.org/10.1111/aos.16724">Acta Ophthalmol 2024</a></p></article>
+    <article><h3>Vitreous Wipe</h3><p data-t="24">Techniek en instrument, gepatenteerd in 2017, om vitreale cortexresten tijdens de operatie van het netvlies te vegen. <a href="https://doi.org/10.1111/aos.13991">Acta Ophthalmol 2019</a></p></article>
+    <article><h3 data-t="25">Diathermiepincet</h3><p data-t="26">Intra-oculair bipolair pincet, gepatenteerd in 2015, dat peelen en coaguleren combineert. Vooral van waarde waar bloedingen het zicht ontnemen. <a href="https://doi.org/10.1111/aos.13619">Acta Ophthalmol 2018</a></p></article>
+  </div>
+</div></section>
+
+<style>.portrait{width:176px;height:176px;border-radius:50%;border:2px solid var(--gold);padding:5px;object-fit:cover;margin-top:32px}.organs{margin-top:40px}@media(max-width:640px){.portrait{width:160px;height:160px}}</style>
+<section class="band" id="over"><div class="wrap split">
+  <header><p class="kicker" data-t="27">Achtergrond</p><h2 data-t="1">Over mij</h2><img class="portrait" src="img/portret.jpg" width="224" height="224" loading="lazy" alt="Koen van Overdam"></header>
+  <div>
+    <div class="prose">
+      <p data-t="28">Sinds 2024 werk ik in het Erasmus MC in Rotterdam en het Retina Operatiecentrum in Ede. Daarvoor was ik vijfentwintig jaar verbonden aan Het Oogziekenhuis Rotterdam: eerst als arts-assistent, vanaf 2005 als vitreoretinaal chirurg.</p>
+      <p data-t="29">Het subretinale PRIMA-implantaat plaatste ik als eerste in Nederland. Ook de eerste Nederlandse subretinale gentherapie, met voretigene neparvovec (Luxturna), voerde ik uit.</p>
+    </div>
+    <dl class="organs">
+      <div><dt data-t="30">2024 tot heden</dt><dd data-t="35">Vitreoretinaal chirurg, Erasmus MC en Retina Operatiecentrum Ede</dd></div>
+      <div><dt>2024</dt><dd data-t="36">Promotie, Erasmus Universiteit Rotterdam</dd></div>
+      <div><dt data-t="31">2005 tot 2023</dt><dd data-t="37">Vitreoretinaal chirurg, Het Oogziekenhuis Rotterdam</dd></div>
+      <div><dt data-t="32">2004 tot 2005</dt><dd data-t="38">Fellowship, Moorfields Eye Hospital, Londen</dd></div>
+      <div><dt data-t="33">1998 tot 2005</dt><dd data-t="39">Opleiding oogheelkunde, Het Oogziekenhuis Rotterdam</dd></div>
+      <div><dt data-t="34">Functies</dt><dd data-t="40">Voorzitter <a href="https://internationalvitreoussociety.com/">International Vitreous Society</a> (in oprichting). Editorial board Acta Ophthalmologica, sinds 2019.</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+.topics{margin-top:48px;columns:2;column-gap:64px}.topics li{break-inside:avoid;display:flex;align-items:baseline;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.topics li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--gold);transform:translateY(-.2em)}
+@media(max-width:640px){.topics{columns:1;margin-top:28px}}
+</style>
+<section class="band mist" id="werkterrein"><div class="wrap">
+  <div class="split end"><div><p class="kicker" data-t="2">Werkterrein</p><h2 data-t="41">Waar ik aan werk</h2></div><p class="intro" data-t="42">De volledige breedte van de netvlieschirurgie, met de nadruk op complexe aandoeningen.</p></div>
+  <ul class="topics"><li data-t="43">Complexe netvliesloslating</li><li data-t="44">Proliferatieve vitreoretinopathie (PVR)</li><li data-t="45">Vitreoschisis en vitreale cortexresten</li><li data-t="46">Glasvochttroebelingen</li><li data-t="47">Retinale hemangioblastomen bij VHL</li><li data-t="48">Subretinaal PRIMA-implantaat</li><li data-t="49">Subretinale gentherapie</li><li data-t="50">Instrumenten en operatietechniek</li></ul>
+</div></section>
+
+<style>
+.f{display:flex;flex-wrap:wrap;gap:8px}.f button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink);font:500 1rem var(--sans);cursor:pointer}.f button:hover{border-color:var(--navy)}.f button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--on)}
+#lijst{margin-top:40px;border-top:2px solid var(--gold)}#lijst li{display:grid;grid-template-columns:4em minmax(0,1fr) 13em;gap:4px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+#lijst b{font-weight:500;color:var(--goldink)}#lijst a{font:400 1.2rem/1.3 var(--serif);text-decoration:none}#lijst a:hover{text-decoration:underline}#lijst small{display:block;font-size:.94rem;color:var(--soft);margin-top:4px}#lijst i{font-style:normal;font-size:.94rem;color:var(--soft)}
+.note{margin-top:28px;color:var(--soft)}
+@media(max-width:760px){#lijst li{grid-template-columns:3em minmax(0,1fr);column-gap:14px}#lijst i{grid-column:2}#lijst a{font-size:1.1rem}}
+</style>
+<section class="band" id="publicaties"><div class="wrap">
+  <div class="split end"><div><p class="kicker" data-t="3">Publicaties</p><h2 data-t="51">Een selectie</h2></div><div class="f" id="filter" role="group" data-l="Filter op onderwerp|Filter by topic" aria-label="Filter op onderwerp"></div></div>
+  <ul id="lijst"></ul>
+  <p class="note" data-t="68">De volledige lijst staat op <a href="https://pubmed.ncbi.nlm.nih.gov/?term=van+Overdam+KA%5BAuthor%5D+OR+van+Overdam+K%5BAuthor%5D&amp;sort=date">PubMed</a> en <a href="https://orcid.org/0000-0002-5425-7210">ORCID</a>.</p>
+</div></section>
+
+<style>.rows li{padding:20px 0;border-top:1px solid var(--line);color:var(--soft)}.rows li:last-child{border-bottom:1px solid var(--line)}.rows strong{display:block;font:500 1.2rem/1.35 var(--serif);color:var(--ink);margin:2px 0 4px}.rows time{color:var(--goldink);font-weight:500;font-size:.94rem}</style>
+<section class="band cream" id="nieuws"><div class="wrap split">
+  <header><p class="kicker" data-t="4">Nieuws</p><h2 data-t="52">Lezingen en publicaties</h2></header>
+  <ul class="rows">
+    <li><time datetime="2026-11-05" data-t="53">5 november 2026</time><strong data-t="56">Lezing over het PRIMA-netvliesimplantaat</strong><span data-t="62">Voor het Rotterdams Natuurkundig Genootschap. In de PRIMAvera-studie verbeterde de gezichtsscherpte klinisch relevant bij 26 van de 32 deelnemers die twaalf maanden werden gevolgd. <a href="https://doi.org/10.1056/NEJMoa2501396">N Engl J Med 2026</a></span></li>
+    <li><time datetime="2026-10" data-t="54">Oktober 2026</time><strong data-t="57">EVER, Florence</strong><span data-t="63">Voordracht over een integratief model van PVR.</span></li>
+    <li><time datetime="2026-10" data-t="54">Oktober 2026</time><strong data-t="58">Euretina, Wenen</strong><span data-t="64">Vitreoschisis en vitreale cortexresten: van ontstaan tot verwijdering.</span></li>
+    <li><time datetime="2026-08" data-t="55">Augustus 2026</time><strong data-t="59">PVR vanuit drie routes</strong><span data-t="65">Review met J. Sebag in Acta Ophthalmologica, <a href="https://doi.org/10.1111/aos.70219">open access</a>.</span></li>
+    <li><time datetime="2026-08" data-t="55">Augustus 2026</time><strong>APVRS, Gold Coast</strong><span data-t="66">Uitgenodigd spreker, met drie voordrachten over PVR.</span></li>
+  </ul>
+</div></section>
+
+<style>
+.panel{background:var(--panel);color:#fff;padding:64px;border-radius:4px;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px 64px}
+.panel .kicker{color:#e8bf62}.panel h2{font-weight:300;font-size:clamp(2rem,3.4vw,2.9rem)}.panel p{color:#d5ddeb;margin-top:18px;max-width:52ch}.panel .kicker{margin:0 0 14px}
+.panel .btn{background:var(--gold);color:#0d1f3c;margin-top:30px;overflow-wrap:anywhere}.panel .btn:hover{background:#fff}.panel a:hover{color:#fff}.panel .btn:hover{color:#0d1f3c}
+.panel h3{font-size:1.3rem;border-top:1px solid #4a72a9;padding-top:16px}.panel h3+p{margin:8px 0 26px}.panel :focus-visible{outline-color:#fff}
+.end2{padding:0 0 48px;font-size:.94rem;color:var(--soft)}.end2 .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+@media(max-width:860px){.panel{grid-template-columns:minmax(0,1fr);padding:40px 24px}}
+</style>
+<section class="band" id="contact"><div class="wrap"><div class="panel">
+  <div><p class="kicker" data-t="5">Contact</p><h2 data-t="60">Onderzoek, onderwijs, lezingen en pers</h2>
+    <a class="btn" href="mailto:k.vanoverdam@erasmusmc.nl">k.vanoverdam@erasmusmc.nl</a>
+    <p data-t="61">Stuur geen medische gegevens per e-mail. Voor een afspraak heeft u een verwijzing nodig. Bel bij vragen over uw behandeling, of bij plotselinge klachten, de kliniek, uw oogarts of huisarts.</p></div>
+  <div><h3>Erasmus MC</h3><p><span data-t="67">Polikliniek Oogheelkunde</span><br>Dr. Molewaterplein 40, 3015 GD Rotterdam<br><a href="tel:+31107040135">(010) 704 01 35</a><br><a href="mailto:k.vanoverdam@erasmusmc.nl">k.vanoverdam@erasmusmc.nl</a></p>
+    <h3>Retina Operatiecentrum</h3><p>Pascalstraat 21, 6716 AZ Ede<br><a href="tel:+31881111990">(088) 111 19 90</a><br><a href="mailto:ede@retina-oc.nl">ede@retina-oc.nl</a></p></div>
+</div></div></section>
+</main>
+<footer class="end2"><div class="wrap"><span>© Van Overdam</span><span><a href="https://www.linkedin.com/in/koen-van-overdam-a0065527/">LinkedIn</a> &nbsp; <a href="https://netvliesoperatie.info/">netvliesoperatie.info</a> &nbsp; <a href="https://internationalvitreoussociety.com/">International Vitreous Society</a></span></div></footer>
+
+<script>
+{
+const P=[
+[2026,"Proliferative vitreoretinopathy: An integrative, multi-pathway perspective on pathogenesis and therapy","van Overdam KA, Sebag J","Acta Ophthalmol","10.1111/aos.70219","PVR"],
+[2026,"Subretinal photovoltaic implant to restore vision in geographic atrophy due to AMD","Holz FG, Le Mer Y, Muqit MMK, et al., met van Overdam KA","N Engl J Med 394(3):232-242","10.1056/NEJMoa2501396","Implantaat"],
+[2026,"Whole-genome landscape of retinal hemangioblastomas","Bals K, Hajjaj A, van Overdam KA, et al.","Transl Vis Sci Technol 15(1):5","10.1167/tvst.15.1.5","VHL"],
+[2024,"Vitreoschisis-induced vitreous cortex remnants in proliferative vitreoretinopathy: A comprehensive review from basic research to clinical practice","van Overdam KA, Veckeneer M, Kiliç E, et al.","Acta Ophthalmol 102(8):859-880","10.1111/aos.16755","PVR"],
+[2024,"Early surgical treatment of retinal haemangioblastomas: 10-year follow-up","van Overdam KA, Veckeneer M, Hajjaj A, et al.","Acta Ophthalmol 102(7):836-842","10.1111/aos.16724","VHL"],
+[2024,"Prevalence of vitreoschisis-induced vitreous cortex remnants over the peripheral retinal surface in eyes undergoing vitrectomy for primary rhegmatogenous retinal detachment","van Overdam KA, van Etten PG, Accou GPBM, et al.","Acta Ophthalmol 102(1):99-106","10.1111/aos.15687","PVR"],
+[2023,"Novel surgical treatment of an intraretinal juxtapapillary hemangioblastoma using intraocular diathermy forceps","van Overdam KA, Hajjaj A, Smid LM, et al.","Case Rep Ophthalmol 14(1):546-554","10.1159/000530687","VHL Instrumenten"],
+[2022,"Novel insights into the pathophysiology of proliferative vitreoretinopathy: The role of vitreoschisis-induced vitreous cortex remnants","van Overdam KA, van den Bosch TPP, van Etten PG, et al.","Acta Ophthalmol 100(8):e1749-e1759","10.1111/aos.15197","PVR"],
+[2022,"Hyalocytes in proliferative vitreo-retinal diseases","Jones CH, Gui W, Schumann RG, et al., met van Overdam K","Expert Rev Ophthalmol 17(4):263-280","10.1080/17469899.2022.2100764","PVR"],
+[2020,"Retinal haemangioblastomas in von Hippel-Lindau germline mutation carriers: progression, complications and treatment outcome","Hajjaj A, van Overdam KA, Oldenburg RA, et al.","Acta Ophthalmol 98(5):464-471","10.1111/aos.14360","VHL"],
+[2019,"Vitreous Wiping, a new technique for removal of vitreous cortex remnants during vitrectomy","van Overdam KA, van Etten PG, van Meurs JC, et al.","Acta Ophthalmol 97(5):e747-e752","10.1111/aos.13991","PVR Instrumenten"],
+[2018,"Intra-ocular diathermy forceps","van Overdam KA, Kilic E, Verdijk RM, et al.","Acta Ophthalmol 96(4):420-422","10.1111/aos.13619","Instrumenten"]];
+const F=[["","Alles","All"],["PVR","PVR en glasvocht","PVR and vitreous"],["VHL","VHL","VHL"],["Implantaat","Implantaat","Implant"],["Instrumenten","Instrumenten","Instruments"]],l=document.getElementById("lijst"),f=document.getElementById("filter");
+let taal="nl",keuze="";const en=()=>taal==="en";
+const toon=k=>{keuze=k;l.innerHTML=P.filter(p=>p[5].includes(k)).map(p=>`<li><b>${p[0]}</b><div><a lang="en" href="https://doi.org/${p[4]}">${p[1]}</a><small>${en()?p[2].replace(", met ",", with "):p[2]}</small></div><i>${p[3]}</i></li>`).join("");
+for(const b of f.children)b.setAttribute("aria-pressed",b.dataset.k===k)};
+const knop=()=>{f.innerHTML=F.map(([k,a,b])=>`<button type="button" data-k="${k}">${en()?b:a}</button>`).join("")};knop();
+f.addEventListener("click",e=>{const b=e.target.closest("button");if(b)toon(b.dataset.k)});toon("");
+const v=document.getElementById("oog"),s=document.getElementById("stil"),d=s.querySelector("path");
+const zet=()=>{d.setAttribute("d",v.paused?"M3.5 1.5l10 6.5-10 6.5z":"M3 2h3.5v12H3zM9.5 2H13v12H9.5z");s.setAttribute("aria-label",v.paused?(en()?"Play animation":"Animatie afspelen"):(en()?"Pause animation":"Animatie pauzeren"))};
+v.addEventListener("play",zet);v.addEventListener("pause",zet);
+s.addEventListener("click",()=>v.paused?v.play().catch(()=>{}):v.pause());
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.autoplay=false;v.pause()}zet();
+
+/* Instellingen: taal, weergave, lettergrootte, voorlezen */
+const $=i=>document.getElementById(i),root=document.documentElement,EN={"0": "Research", "1": "About", "2": "Field of work", "3": "Publications", "4": "News", "5": "Contact", "6": "Koen A. van&nbsp;Overdam, MD, PhD", "7": "Consultant Vitreoretinal Surgeon, Rotterdam and Ede, the Netherlands", "8": "Open the eye in 3D", "9": "Are you a patient, or referring one? Go to <a href=\"https://netvliesoperatie.info/?lang=en\">netvliesoperatie.info<\/a>.", "10": "Why does scar tissue form after a retinal detachment, and how do we prevent it?", "11": "Vitreous remnants on the retina", "12": "Haemangioblastomas in von Hippel-Lindau disease", "13": "New instruments for vitreoretinal surgery", "14": "Vitreous cortex remnants", "15": "What stays behind on the retina", "16": "When the vitreous detaches, its posterior cortex can split (vitreoschisis), leaving a thin layer of vitreous on the retina.", "17": "of eyes had such remnants on the peripheral retina at vitrectomy for retinal detachment, in a prospective study of 100 eyes. The remnants were associated with proliferative vitreoretinopathy (PVR) and with redetachment. <a href=\"https://doi.org/10.1111/aos.15687\">Acta Ophthalmol 2024<\/a>", "18": "With J. Sebag, I described PVR as the interplay of three pathways: vitreous scaffolds, inflammatory conditioning and retinal remodelling. <a href=\"https://doi.org/10.1111/aos.70219\">Acta Ophthalmol 2026<\/a>", "19": "Disease and technique", "20": "From clinical course to instrument", "21": "Alongside PVR, I study a rare retinal tumour and develop tools for the operation itself.", "22": "Haemangioblastomas in VHL", "23": "Vascular tumours of the retina that can leak and form scar tissue. I study their course, their genetics and the value of early surgery, with ten years of follow-up. <a href=\"https://doi.org/10.1111/aos.16724\">Acta Ophthalmol 2024<\/a>", "24": "Technique and instrument, patented in 2017, for wiping vitreous cortex remnants off the retina during surgery. <a href=\"https://doi.org/10.1111/aos.13991\">Acta Ophthalmol 2019<\/a>", "25": "Diathermy forceps", "26": "Intraocular bipolar forceps, patented in 2015, that combine peeling and coagulation. Most useful where bleeding obscures the view. <a href=\"https://doi.org/10.1111/aos.13619\">Acta Ophthalmol 2018<\/a>", "27": "Background", "28": "Since 2024 I have worked at Erasmus MC in Rotterdam and at Retina Operatiecentrum, a vitreoretinal surgery centre in Ede. Before that I spent twenty-five years at the Rotterdam Eye Hospital, first as a resident and from 2005 as a vitreoretinal surgeon.", "29": "I performed the first implantation of the subretinal PRIMA implant in the Netherlands, and the first Dutch subretinal gene therapy, with voretigene neparvovec (Luxturna).", "30": "2024 to present", "31": "2005 to 2023", "32": "2004 to 2005", "33": "1998 to 2005", "34": "Roles", "35": "Vitreoretinal surgeon, Erasmus MC and Retina Operatiecentrum Ede", "36": "PhD, Erasmus University Rotterdam", "37": "Vitreoretinal surgeon, Rotterdam Eye Hospital", "38": "Fellowship, Moorfields Eye Hospital, London", "39": "Residency in ophthalmology, Rotterdam Eye Hospital", "40": "President, <a href=\"https://internationalvitreoussociety.com/\">International Vitreous Society<\/a> (in formation). Editorial board, Acta Ophthalmologica, since 2019.", "41": "What I work on", "42": "The full range of vitreoretinal surgery, with an emphasis on complex disease.", "43": "Complex retinal detachment", "44": "Proliferative vitreoretinopathy (PVR)", "45": "Vitreoschisis and vitreous cortex remnants", "46": "Vitreous floaters", "47": "Retinal haemangioblastomas in VHL", "48": "Subretinal PRIMA implant", "49": "Subretinal gene therapy", "50": "Instruments and surgical technique", "51": "A selection", "52": "Talks and publications", "53": "5 November 2026", "54": "October 2026", "55": "August 2026", "56": "Lecture on the PRIMA retinal implant", "57": "EVER, Florence", "58": "EURETINA, Vienna", "59": "PVR from three pathways", "60": "Research, teaching, lectures and press", "61": "Please do not send medical information by email. An appointment requires a referral. For questions about your treatment, or if you have sudden symptoms, call the clinic, your ophthalmologist or your GP.", "62": "For the Rotterdams Natuurkundig Genootschap, a Rotterdam science society. In the PRIMAvera study, visual acuity improved to a clinically meaningful degree in 26 of the 32 participants followed for twelve months. <a href=\"https://doi.org/10.1056/NEJMoa2501396\">N Engl J Med 2026<\/a>", "63": "Talk on an integrative model of PVR.", "64": "Vitreoschisis and vitreous cortex remnants: from formation to removal.", "65": "Review with J. Sebag in Acta Ophthalmologica, <a href=\"https://doi.org/10.1111/aos.70219\">open access<\/a>.", "66": "Invited speaker, with three talks on PVR.", "67": "Ophthalmology outpatient clinic", "68": "The full list is on <a href=\"https://pubmed.ncbi.nlm.nih.gov/?term=van+Overdam+KA%5BAuthor%5D+OR+van+Overdam+K%5BAuthor%5D&amp;sort=date\">PubMed<\/a> and <a href=\"https://orcid.org/0000-0002-5425-7210\">ORCID<\/a>."};
+const haal=k=>{try{return localStorage.getItem(k)}catch{return null}},bewaar=(k,w)=>{try{localStorage.setItem(k,w)}catch{}};
+const vert=[...document.querySelectorAll("[data-t]")].map(e=>[e,e.innerHTML,EN[e.dataset.t]]);
+const TI=["Koen van Overdam","Koen van Overdam, vitreoretinal surgeon"],DE=[document.querySelector("meta[name=description]").content,"Koen A. van Overdam, MD, PhD, consultant vitreoretinal surgeon in Rotterdam and Ede. Research on PVR, vitreoschisis and vitreous cortex remnants, publications, instruments and news."];
+const zetTaal=t=>{stil();taal=t;const n=+en();root.lang=t;
+for(const [e,a,b] of vert)e.innerHTML=n?b:a;
+for(const e of document.querySelectorAll("[data-n]"))e.textContent=e.dataset.n.split("|")[n];
+for(const e of document.querySelectorAll("[data-l]"))e.setAttribute("aria-label",e.dataset.l.split("|")[n]);
+for(const b of document.querySelectorAll("[data-taal]"))b.setAttribute("aria-pressed",b.dataset.taal===t);
+$("naar3d").href="https://netvliesoperatie.info/"+(n?"?lang=en":"")+"#3d-oog";document.title=TI[n];document.querySelector("meta[name=description]").content=DE[n];
+knop();toon(keuze);zet()};
+const donker=d=>{d?root.dataset.weergave="donker":delete root.dataset.weergave;$("donker").setAttribute("aria-pressed",d);$("licht").setAttribute("aria-pressed",!d);
+const bron=d?"img/oog-donker":"img/oog";if(!v.currentSrc.endsWith(bron+".mp4")&&v.getAttribute("src")!==bron+".mp4"){const t=v.currentTime,p=v.paused&&!v.autoplay;v.poster=bron+".jpg";v.src=bron+".mp4";v.addEventListener("loadedmetadata",()=>{v.currentTime=t;if(!p)v.play().catch(()=>{})},{once:true})}};
+const held=w=>{$("held").value=w;$("held-o").value=w+"%";root.style.filter=+w===100?"":`brightness(${w}%)`};
+const letter=w=>{$("let").value=w;$("let-o").value=w+"%";root.style.fontSize=+w===100?"":w+"%"};
+for(const b of document.querySelectorAll("[data-taal]"))b.addEventListener("click",()=>{zetTaal(b.dataset.taal);bewaar("site-lang",b.dataset.taal)});
+$("licht").addEventListener("click",()=>{donker(false);bewaar("site-weergave","licht")});$("donker").addEventListener("click",()=>{donker(true);bewaar("site-weergave","donker")});
+$("held").addEventListener("input",e=>{held(e.target.value);bewaar("site-helder",e.target.value)});$("let").addEventListener("input",e=>{letter(e.target.value);bewaar("site-letter",e.target.value)});
+$("r-weer").addEventListener("click",()=>{donker(false);held(100);bewaar("site-weergave","licht");bewaar("site-helder",100)});$("r-let").addEventListener("click",()=>{letter(100);bewaar("site-letter",100)});
+const luiken=[...document.querySelectorAll(".bar details")];
+for(const d of luiken)d.addEventListener("toggle",()=>{if(d.open)for(const o of luiken)if(o!==d)o.open=false});
+document.addEventListener("click",e=>{if(!e.target.closest(".bar details"))for(const d of luiken)d.open=false});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")for(const d of luiken)if(d.open){d.open=false;d.querySelector("summary").focus()}});
+
+/* Voorlezen: blok voor blok, vanaf het deel dat in beeld is */
+const ss=window.speechSynthesis;let rij=[],nr=0,beurt=0,bezig=false,wacht=false;
+function knopLees(){const n=+en();$("lees").textContent=(bezig&&!wacht?["Pauze","Pause"]:bezig?["Verder","Resume"]:["Afspelen","Play"])[n]}
+function stil(){beurt++;if(ss)ss.cancel();bezig=wacht=false;for(const e of document.querySelectorAll(".leest"))e.classList.remove("leest");knopLees()}
+function spreek(){for(const e of document.querySelectorAll(".leest"))e.classList.remove("leest");const e=rij[nr];if(!e){stil();return}
+const mijn=++beurt,u=new SpeechSynthesisUtterance((e.matches(".kicker")?e.textContent:e.innerText).replace(/\s+/g," ")),t=(e.closest("[lang]").lang||taal)==="en"?"en-GB":"nl-NL";u.lang=t;const st=ss.getVoices(),vs=st.find(x=>x.lang.replace("_","-")===t)||st.find(x=>x.lang.startsWith(t.slice(0,2)));if(vs)u.voice=vs;u.rate=+$("snel").value;
+e.classList.add("leest");const r=e.getBoundingClientRect();if(r.top<140||r.bottom>innerHeight-40)e.scrollIntoView({block:"center"});
+u.onend=u.onerror=()=>{if(mijn===beurt&&!wacht){nr++;spreek()}};ss.speak(u)}
+$("lees").addEventListener("click",()=>{if(!ss)return;if(bezig&&!wacht){wacht=true;beurt++;ss.cancel();knopLees();return}
+if(bezig){wacht=false;knopLees();spreek();return}
+rij=[...document.querySelectorAll("main :is(h1,h2,h3,p,dt,dd,.parts li,.topics li,.rows time,.rows strong,.rows span,#lijst a)")].filter(e=>e.offsetParent&&!e.parentElement.closest("p,dd"));
+nr=Math.max(0,rij.findIndex(e=>e.getBoundingClientRect().bottom>140));bezig=true;wacht=false;knopLees();spreek()});
+$("stop").addEventListener("click",()=>stil());
+$("snel").addEventListener("input",e=>{$("snel-o").value=(+e.target.value).toFixed(1)+"×"});$("snel").addEventListener("change",()=>{if(bezig&&!wacht){beurt++;ss.cancel();spreek()}});
+if(!ss){$("lees").disabled=$("stop").disabled=true;$("geen").hidden=false}addEventListener("pagehide",()=>{if(ss)ss.cancel()});
+
+const vraag=new URLSearchParams(location.search).get("lang"),begin=vraag==="en"||vraag==="nl"?vraag:haal("site-lang");
+if(begin==="en")zetTaal("en");if(haal("site-weergave")==="donker")donker(true);
+const h0=+haal("site-helder"),l0=+haal("site-letter");if(h0>=60&&h0<=130)held(h0);if(l0>=90&&l0<=135)letter(l0);
+}
+</script>
 </body>
 </html>
